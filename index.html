@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="五征青小贮——五征青贮机械产品介绍平台与智能问答机器人，带您快速了解收获、打捆、包膜全系列装备。" />
+  <title>五征青小贮 · 青贮机械产品介绍平台</title>
+  <script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="announce">
+    <div class="container announce-inner">
+      <span>五征青贮机械全系装备上线</span>
+      <span class="announce-sep">·</span>
+      <span>收获 / 打捆 / 包膜 一站式了解</span>
+      <button class="announce-link" id="announceChat">咨询青小贮 →</button>
+    </div>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="五征青小贮首页">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="34" height="34">
+            <path d="M20 4c8 3 13 9 13 17 0 7-5 13-13 15-8-2-13-8-13-15C7 13 12 7 20 4Z" fill="#fff" opacity=".16"/>
+            <path d="M13 26c1-7 6-12 15-15-1 8-5 13-12 15" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+            <path d="M13 30c4-6 9-9 15-11" fill="none" stroke="#8bd44a" stroke-width="2.6" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>五征青小贮</strong>
+          <small>WUZHENG SILOGEAR</small>
+        </span>
+      </a>
+
+      <nav class="nav" id="siteNav" aria-label="主导航">
+        <a href="#products">产品中心</a>
+        <a href="#workflow">作业流程</a>
+        <a href="#scenarios">场景选型</a>
+        <a href="#service">服务支持</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn btn-ghost" id="openLeadFromHeader">需求登记</button>
+        <button class="btn btn-primary btn-chat" id="openChatFromHeader">
+          <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M12 3c5 0 9 3.6 9 8 0 2.2-1 4.2-2.7 5.7.2 1.7 1 3.2 2.2 4.3-2.3-.4-4.3-1.3-5.7-2.6A10 10 0 0 1 12 19c-5 0-9-3.6-9-8s4-8 9-8Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          咨询机器人
+        </button>
+        <button class="nav-toggle" id="navToggle" aria-label="打开导航" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="dot"></span> 五征青贮机械 · 智能产品平台</div>
+          <h1>把青贮作业<br />讲清楚，<em>选明白</em></h1>
+          <p class="hero-lead">从田间收获到打捆包膜，7 款五征青贮装备一次看全。不了解产品？直接问“青小贮”，参数、效率、选型问题随时解答。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="#products">查看全部产品 <span aria-hidden="true">↓</span></a>
+            <button class="btn btn-outline btn-lg" id="openChatFromHero">让青小贮帮我选型</button>
+          </div>
+          <div class="hero-metrics">
+            <div><strong>7</strong><span>款在售机型</span></div>
+            <div><strong>4</strong><span>大作业环节覆盖</span></div>
+            <div><strong>2–10</strong><span>km/h 作业速度</span></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-photo">
+            <img src="assets/products/product-1.png" alt="4QZ-2600 青饲料收获机在玉米田作业" />
+            <div class="photo-caption">
+              <span>4QZ-2600</span>
+              <small>青饲料收获机</small>
+            </div>
+          </div>
+          <div class="float-card float-card-a">
+            <span class="float-icon">7</span>
+            <div><strong>一机多用</strong><small>玉米 / 牧草 / 甘蔗 / 高粱</small></div>
+          </div>
+          <div class="float-card float-card-b">
+            <span class="float-icon">AI</span>
+            <div><strong>智能问答</strong><small>参数、选型随时问</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="value-strip">
+      <div class="container value-grid">
+        <div><span class="value-num">01</span><strong>官方手册数据</strong><small>参数均来自产品宣传册</small></div>
+        <div><span class="value-num">02</span><strong>全链路覆盖</strong><small>收获 · 打捆 · 包膜</small></div>
+        <div><span class="value-num">03</span><strong>场景化选型</strong><small>按地块与作物快速推荐</small></div>
+        <div><span class="value-num">04</span><strong>即时答疑</strong><small>青小贮 7×24 小时在线</small></div>
+      </div>
+    </section>
+
+    <section class="section" id="products">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">PRODUCTS</span>
+            <h2>产品中心</h2>
+            <p>按作业环节筛选，点击查看完整参数；也可以直接问青小贮。</p>
+          </div>
+          <div class="filters" id="productFilters" role="tablist" aria-label="产品分类筛选">
+            <button class="filter active" data-filter="all" role="tab" aria-selected="true">全部</button>
+            <button class="filter" data-filter="harvest" role="tab" aria-selected="false">收获机</button>
+            <button class="filter" data-filter="integrated" role="tab" aria-selected="false">收获打捆一体</button>
+            <button class="filter" data-filter="baler" role="tab" aria-selected="false">打捆包膜一体</button>
+            <button class="filter" data-filter="wrapper" role="tab" aria-selected="false">包膜机</button>
+          </div>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="workflow">
+      <div class="container">
+        <div class="section-head center">
+          <div>
+            <span class="section-kicker">WORKFLOW</span>
+            <h2>从田间到饲喂，四步闭环</h2>
+            <p>不同机型组合，覆盖“收—切—捆—包”全流程。</p>
+          </div>
+        </div>
+        <div class="flow-grid">
+          <article class="flow-card">
+            <div class="flow-index">01</div>
+            <div class="flow-icon"><svg viewBox="0 0 32 32"><path d="M6 21c5-1 7-5 10-9 2-3 5-4 10-4M6 21c4 4 9 6 16 4 3-1 5-3 4-6-1-4-5-4-8-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+            <h3>收割</h3>
+            <p>直切割台配合圆盘式割刀，适配全株玉米、牧草、甘蔗、高粱等作物。</p>
+            <span>推荐：4QZ 系列</span>
+          </article>
+          <article class="flow-card">
+            <div class="flow-index">02</div>
+            <div class="flow-icon"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 6v20M6 16h20M9 9l14 14M23 9 9 23" fill="none" stroke="currentColor" stroke-width="1.4" opacity=".65"/></svg></div>
+            <h3>切碎与籽粒破碎</h3>
+            <p>滚筒式切碎机构搭配对辊式籽粒破碎，提高破碎率与切碎质量。</p>
+            <span>推荐：4QZ-350 / 450</span>
+          </article>
+          <article class="flow-card">
+            <div class="flow-index">03</div>
+            <div class="flow-icon"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="9" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="16" cy="16" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 4v3M16 25v3M4 16h3M25 16h3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+            <h3>打捆</h3>
+            <p>高密度圆捆成型，锁住营养；作业效率最高可达 60 捆/小时。</p>
+            <span>推荐：9YDB / 4QYM</span>
+          </article>
+          <article class="flow-card">
+            <div class="flow-index">04</div>
+            <div class="flow-icon"><svg viewBox="0 0 32 32"><path d="M8 24V10a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v14M8 18h16M12 24h8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+            <h3>包膜</h3>
+            <p>专用牧草膜阻隔空气与水分，利于青贮发酵与长途运输。</p>
+            <span>推荐：4QM-1200</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="scenarios">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">SELECTION</span>
+            <h2>按场景快速选型</h2>
+            <p>不确定哪款合适？先看看典型场景，或把需求告诉青小贮。</p>
+          </div>
+          <button class="btn btn-outline" id="openChatFromScenarios">帮我推荐 →</button>
+        </div>
+        <div class="scenario-grid">
+          <article class="scenario-card">
+            <span class="scenario-tag">中小地块</span>
+            <h3>灵活高效，一机多用</h3>
+            <p>地块分散、作物多样，需要兼顾收获与转场效率。</p>
+            <div class="scenario-rec"><small>推荐机型</small><strong>4QZ-2600</strong></div>
+            <button class="text-link" data-ask="中小地块选哪款？">问青小贮</button>
+          </article>
+          <article class="scenario-card">
+            <span class="scenario-tag">大规模农场</span>
+            <h3>大幅宽，高功率</h3>
+            <p>连片作业追求吞吐能力与稳定连续作业。</p>
+            <div class="scenario-rec"><small>推荐机型</small><strong>4QZ-450 / 4QZ-350</strong></div>
+            <button class="text-link" data-ask="大规模农场推荐哪款收获机？">问青小贮</button>
+          </article>
+          <article class="scenario-card">
+            <span class="scenario-tag">收捆一体</span>
+            <h3>一边收获一边成捆</h3>
+            <p>减少后续环节，收割后快速完成高密度打捆。</p>
+            <div class="scenario-rec"><small>推荐机型</small><strong>4QZ-M2600</strong></div>
+            <button class="text-link" data-ask="收获打捆一体机有什么优势？">问青小贮</button>
+          </article>
+          <article class="scenario-card">
+            <span class="scenario-tag">青贮/黄贮储存</span>
+            <h3>打捆包膜一步到位</h3>
+            <p>全株青贮、玉米秸秆、黄贮秸秆都可覆盖，便于储存运输。</p>
+            <div class="scenario-rec"><small>推荐机型</small><strong>9YDB-100 / 4QYM-1210</strong></div>
+            <button class="text-link" data-ask="打捆包膜一体机效率怎么样？">问青小贮</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="service">
+      <div class="container">
+        <div class="section-head center">
+          <div>
+            <span class="section-kicker">SUPPORT</span>
+            <h2>服务与支持</h2>
+            <p>买前选型、参数核对、使用咨询，都可以先问青小贮。</p>
+          </div>
+        </div>
+        <div class="support-grid">
+          <article class="support-card">
+            <div class="support-icon"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="11" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 12h5a3 3 0 0 1 0 6h-5v6M12 12v12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+            <h3>参数速查</h3>
+            <p>割幅、功率、整机质量、切段长度、轮距等手册数据一问即得。</p>
+          </article>
+          <article class="support-card">
+            <div class="support-icon"><svg viewBox="0 0 32 32"><path d="M6 9h20v14H6z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 14h8M10 18h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+            <h3>选型建议</h3>
+            <p>根据地块规模、作物类型、是否要打捆包膜，给出机型建议。</p>
+          </article>
+          <article class="support-card">
+            <div class="support-icon"><svg viewBox="0 0 32 32"><path d="M16 4 5 9v7c0 7 4.5 11 11 13 6.5-2 11-6 11-13V9L16 4Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="m11 16 4 4 7-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+            <h3>资料可追溯</h3>
+            <p>机器人回答标注来源，关键数据可回到产品手册核对。</p>
+          </article>
+          <article class="support-card">
+            <div class="support-icon"><svg viewBox="0 0 32 32"><path d="M5 20a11 11 0 0 1 22 0" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 20v6M11 26h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+            <h3>需求登记</h3>
+            <p>留下地区、作物与规模，方便客户经理进一步对接配置与报价。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container cta-inner">
+        <div>
+          <h2>还有问题？直接问青小贮</h2>
+          <p>输入作物、亩数或机型，机器人会基于产品手册给出回答。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-white btn-lg" id="openChatFromCta">开始咨询</button>
+          <button class="btn btn-outline-light btn-lg" id="openLeadFromCta">登记需求</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>五征青小贮</strong>
+        <p>青贮机械产品展示与智能问答平台</p>
+      </div>
+      <div class="footer-note">
+        <p>资料来源：五征青贮机械宣传册。页面参数用于产品了解，具体配置请以实际合同及官方说明为准。</p>
+        <p>© 2026 五征青贮机械 · 产品介绍演示平台</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Product detail modal -->
+  <div class="modal-backdrop" id="productModal" aria-hidden="true">
+    <div class="modal modal-wide" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="productModalClose" aria-label="关闭">×</button>
+      <div class="modal-body" id="productModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Lead form modal -->
+  <div class="modal-backdrop" id="leadModal" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="leadTitle">
+      <button class="modal-close" id="leadModalClose" aria-label="关闭">×</button>
+      <div class="lead-form-wrap">
+        <span class="section-kicker">CONTACT</span>
+        <h2 id="leadTitle">登记您的需求</h2>
+        <p>填写后我们会记录在本机演示数据中，方便后续对接。</p>
+        <form id="leadForm">
+          <div class="form-row">
+            <label>称呼<input name="name" required placeholder="如何称呼您" /></label>
+            <label>联系电话<input name="phone" required inputmode="tel" placeholder="手机号" /></label>
+          </div>
+          <div class="form-row">
+            <label>所在地区<input name="region" placeholder="省 / 市 / 县" /></label>
+            <label>关注机型<input name="model" placeholder="如 4QZ-450，可留空" /></label>
+          </div>
+          <label>作业需求<textarea name="need" rows="3" placeholder="作物类型、种植面积、是否需要打捆包膜等"></textarea></label>
+          <button class="btn btn-primary btn-block" type="submit">提交需求</button>
+        </form>
+        <p class="form-tip" id="leadTip" hidden>已登记成功！这是演示页面，数据仅保存在您的浏览器本地。</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Chat widget -->
+  <div class="chat-widget">
+    <div class="chat-panel" id="chatPanel" aria-hidden="true">
+      <div class="chat-header">
+        <div class="chat-avatar" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="26" height="26"><rect x="6" y="9" width="20" height="16" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="17" r="1.4" fill="currentColor"/><circle cx="20" cy="17" r="1.4" fill="currentColor"/><path d="M16 9V5M13 5h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <div class="chat-head-text">
+          <strong>青小贮 · 智能顾问</strong>
+          <small><span class="status-dot"></span> 在线 · 基于产品手册</small>
+        </div>
+        <button class="chat-minimize" id="chatMinimize" aria-label="收起聊天窗口">−</button>
+      </div>
+      <div class="chat-messages" id="chatMessages" role="log" aria-live="polite"></div>
+      <div class="quick-questions" id="quickQuestions"></div>
+      <form class="chat-input" id="chatForm">
+        <input id="chatInput" type="text" autocomplete="off" placeholder="输入问题，如：4QZ-450 割幅多少？" aria-label="输入问题" />
+        <button type="submit" aria-label="发送">
+          <svg viewBox="0 0 24 24" width="19" height="19"><path d="m4 12 16-8-5 8 5 8-16-8Z" fill="currentColor"/></svg>
+        </button>
+      </form>
+    </div>
+    <button class="chat-launcher" id="chatLauncher" aria-label="打开青小贮问答机器人" aria-expanded="false">
+      <svg viewBox="0 0 32 32" width="28" height="28"><rect x="5" y="8" width="22" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="16.5" r="1.5" fill="currentColor"/><circle cx="20" cy="16.5" r="1.5" fill="currentColor"/><path d="M16 8V4M13 4h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span class="chat-badge">问</span>
+    </button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
