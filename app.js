@@ -677,12 +677,12 @@ function closeModal(el) {
 /* ---------- Chat ---------- */
 const QUICK_QUESTIONS = ['有哪些产品？', '帮我推荐机型', '4QZ-450 割幅多少？', '打捆包膜效率', '多少钱？'];
 
-function appendMessage(role, text, source) {
+function appendMessage(role, text) {
   const wrap = $('#chatMessages');
   const msg = document.createElement('div');
   msg.className = 'msg ' + role;
   const avatar = role === 'bot' ? '<span class="msg-avatar">青</span>' : '';
-  msg.innerHTML = `${avatar}<div class="msg-bubble">${escapeHtml(text)}${source ? `<span class="msg-source">${escapeHtml(source)}</span>` : ''}</div>`;
+  msg.innerHTML = `${avatar}<div class="msg-bubble">${escapeHtml(text)}</div>`;
   wrap.appendChild(msg);
   wrap.scrollTop = wrap.scrollHeight;
 }
