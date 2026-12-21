@@ -86,8 +86,33 @@ const PRODUCTS = [
       ['适合圆捆尺寸', '直径 900–1200 mm，高度 850–1000 mm'],
       ['适合圆捆重量', '≤ 800 kg'], ['膜宽度', '500 mm'],
       ['膜卷数量', '2'], ['控制装置', '自动'],
-      ['配套动力', '≥ 90 马力拖拉机'], ['工作电压', '12 V'],
+      ['配套动力', '＞66（轮式拖拉机）kW'], ['工作电压', '12 V'],
       ['工作流量', '30 L/min']
+    ]
+  },
+  {
+    id: '4qm-1200-self',
+    model: '4QM-1200自走式',
+    name: '4QM-1200 自走式包膜机',
+    category: '青饲料包膜机',
+    categoryKey: 'wrapper',
+    image: 'assets/products/product-3.png',
+    tag: '自走式 · 快速包膜锁鲜',
+    desc: '搭配 4QZ-M30 / 4QZ-M2600 使用可实现快速包膜锁鲜，电控液压、自动化程度高。',
+    highlights: [
+      '自走式包膜机，搭配 4QZ-M30 / 4QZ-M2600 使用，实现快速包膜锁鲜。',
+      '采用电控液压技术，自动化程度高，操作轻松方便。',
+      '膜架回转半径 1300 mm，适用直径 900–1200 mm、长度 850–1000 mm 圆捆。'
+    ],
+    pills: [['整机尺寸', '6250×1900×2630 mm'], ['额定载重', '3500 kg'], ['发动机功率', '36.8 kW'], ['排放标准', '非道路国四']],
+    params: [
+      ['型号名称', '4QM-1200（自走式）'], ['整机外形尺寸（长×宽×高）', '6250×1900×2630 mm'],
+      ['额定载重量', '3500 kg'], ['配套发动机额定功率', '36.8 kW'],
+      ['排放标准', '非道路国四'], ['卸载高度', '2800 mm'],
+      ['轴距', '1900 mm'], ['轮距', '1600 mm'],
+      ['轮胎规格', '20.5/70-16'], ['最大爬坡能力', '28°'],
+      ['膜架回转半径', '1300 mm'], ['膜架数量', '2'],
+      ['适用草捆直径范围', '900~1200 mm'], ['适用草捆长度范围', '850~1000 mm']
     ]
   },
   {
@@ -221,6 +246,7 @@ const MODEL_ALIASES = {
   '4qz-m2600': '4QZ-M2600', '4qzm2600': '4QZ-M2600', 'm2600': '4QZ-M2600',
   '4qm-1200': '4QM-1200', '4qm1200': '4QM-1200', '1200包膜机': '4QM-1200',
   'lx6': '4QM-1200', 'lz6': '4QM-1200', '4qm1200包膜机': '4QM-1200',
+  '4qm-1200自走式': '4QM-1200自走式', '4qm1200自走式': '4QM-1200自走式', '自走式包膜机': '4QM-1200自走式', '1200自走式包膜机': '4QM-1200自走式',
   '4qz-350': '4QZ-350', '4qz350': '4QZ-350', '350收获机': '4QZ-350',
   'h350a': '4QZ-350', 'h350b': '4QZ-350', 'h350': '4QZ-350',
   '4qz-450': '4QZ-450', '4qz450': '4QZ-450', '450收获机': '4QZ-450',
@@ -242,7 +268,8 @@ const EFFICIENCY_DATA = {
   '4QZ-450': '50–60 吨/小时（别名 H450 / H450A）',
   '9YDB-100': '青贮 40–60 捆/20–30 吨每小时，黄贮 40–60 捆/13–20 吨每小时（别名 R6）',
   '4QYM-1210': '青贮 40–60 捆/32–96 吨每小时，黄贮 40–60 捆/21–32 吨每小时（别名 R8）',
-  '4QM-1200': '55–60 捆/小时（别名 LX6）'
+  '4QM-1200': '55–60 捆/小时（别名 LX6）',
+  '4QM-1200自走式': '与 4QZ-M30 / 4QZ-M2600 配套快速包膜锁鲜'
 };
 
 const PARAM_PATTERNS = [
@@ -268,10 +295,10 @@ const FAQ = [
     id: 'catalog',
     triggers: ['有哪些产品', '产品有哪些', '都有什么产品', '全部产品', '产品列表', '有哪些机型', '什么机型', '产品有哪些型号', '介绍一下产品'],
     products: [],
-    answer: () => `目前平台收录 7 款五征青贮装备，按作业环节分为四类：
+    answer: () => `目前平台收录 8 款五征青贮装备，按作业环节分为四类：
 1）青饲料收获机：4QZ-2600、4QZ-350、4QZ-450；
 2）青饲料收获打捆一体机：4QZ-M2600；
-3）青饲料包膜机：4QM-1200；
+3）青饲料包膜机：4QM-1200（悬挂式）、4QM-1200自走式；
 4）打捆包膜一体机：9YDB-100、4QYM-1210。
 你可以直接说型号，我再给你详细参数。`
   },
@@ -297,7 +324,7 @@ const FAQ = [
     id: 'wrapper-info',
     triggers: ['包膜机', '4qm-1200', '圆捆包膜', '包膜'],
     products: ['4QM-1200'],
-    answer: () => '4QM-1200 是青饲料包膜机，配套青贮收获打捆机使用。适合圆捆直径 900–1200 mm、高度 850–1000 mm，最大圆捆重量 ≤800 kg；膜宽 500 mm、2 卷膜，自动电控液压控制，配套 ≥90 马力拖拉机，工作电压 12 V、流量 30 L/min。'
+    answer: () => '4QM-1200 有悬挂式和自走式两款包膜机。悬挂式配套青贮收获打捆机使用，适合圆捆直径 900–1200 mm、高度 850–1000 mm，最大圆捆重量 ≤800 kg；膜宽 500 mm、2 卷膜，自动电控液压控制，配套动力 ＞66 kW（轮式拖拉机），工作电压 12 V、流量 30 L/min。自走式可与 4QZ-M30 / 4QZ-M2600 配套快速包膜锁鲜，额定载重 3500 kg、发动机 36.8 kW（非道路国四）。'
   },
   {
     id: 'baler-wrapper',
@@ -327,7 +354,7 @@ const FAQ = [
     id: 'power',
     triggers: ['动力', '马力', '功率', '配套动力', '多少千瓦'],
     products: [],
-    answer: () => '动力需求因机型而异：4QZ-2600 为 235 kW，4QZ-M2600 为 235 kW，4QZ-350 为 266 kW，4QZ-450 为 353 kW。打捆包膜一体机可用电动机或拖拉机：9YDB-100 / 4QYM-1210 均为 37 kW 电动机或 44.1–95.6 kW 拖拉机；4QM-1200 需 ≥90 马力拖拉机。'
+    answer: () => '动力需求因机型而异：4QZ-2600 为 235 kW，4QZ-M2600 为 235 kW，4QZ-350 为 266 kW，4QZ-450 为 353 kW。打捆包膜一体机可用电动机或拖拉机：9YDB-100 / 4QYM-1210 均为 37 kW 电动机或 44.1–95.6 kW 拖拉机；4QM-1200 悬挂式需 ＞66 kW（轮式拖拉机），4QM-1200自走式 为 36.8 kW 发动机。'
   },
   {
     id: 'efficiency',
@@ -443,7 +470,7 @@ const FAQ = [
     triggers: ['LX6', 'LZ6', '悬挂式包膜机', '自走式包膜机', '包膜机优势', '包膜层数'],
     products: ['4QM-1200'],
     source: '来源：五征青贮产品介绍V2 第11页',
-    answer: () => 'LX6 为悬挂式、LZ6 为自走式青饲料圆捆包膜机，可悬挂在拖拉机或装载机上，操作方便、移动灵活。采用电控液压技术，自动化程度高、作业速度恒定，可通过控制盒调整旋转圈数增减包膜层数。对应平台中的 4QM-1200 包膜机，作业效率 55–60 捆/小时。'
+    answer: () => 'LX6 为悬挂式、LZ6 为自走式青饲料圆捆包膜机，可悬挂在拖拉机或装载机上，操作方便、移动灵活。采用电控液压技术，自动化程度高、作业速度恒定，可通过控制盒调整旋转圈数增减包膜层数。对应平台中的 4QM-1200（悬挂式）与 4QM-1200自走式 两款包膜机，悬挂式作业效率 55–60 捆/小时。'
   },
   {
     id: 'working-modes',
@@ -764,11 +791,53 @@ function initChat() {
 }
 
 /* ---------- Lead form ---------- */
+/* ---------- 需求登记云端提交配置 ----------
+ * LEAD_WEBHOOK: 企业微信智能表格「接收外部数据」Webhook 地址。
+ * LEAD_FIELD_MAP: 表单字段 -> 智能表格字段ID 的映射。
+ * 在智能表格右上角「接收外部数据」开启后可获得这两项，填入即可生效。
+ */
+const LEAD_WEBHOOK = '';
+const LEAD_FIELD_MAP = {
+  name: 'f49b07',
+  phone: 'f6aefd',
+  region: 'f3828c',
+  model: 'ff3306',
+  need: 'fc83f0',
+  time: 'f9348a',
+  status: 'ffbd46'
+};
+
+async function submitLead(data, time) {
+  // 本地留存：既作兜底，也在 Webhook 未配置时保证表单可用
+  try {
+    const saved = JSON.parse(localStorage.getItem('wuzheng_leads') || '[]');
+    saved.push(Object.assign({}, data, { time }));
+    localStorage.setItem('wuzheng_leads', JSON.stringify(saved));
+  } catch (_) {}
+  if (!LEAD_WEBHOOK) return; // 云端通道未启用时仅本地留存，不报错
+  const values = {};
+  Object.keys(LEAD_FIELD_MAP).forEach((k) => {
+    if (k === 'status') { values[LEAD_FIELD_MAP[k]] = [{ text: '待查看' }]; return; }
+    const v = k === 'time' ? time : (data[k] || '');
+    values[LEAD_FIELD_MAP[k]] = v;
+  });
+  const payload = { add_records: [{ values }] };
+  const res = await fetch(LEAD_WEBHOOK, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(payload)
+  });
+  if (!res.ok) throw new Error('submit failed: ' + res.status);
+  const result = await res.json().catch(() => ({}));
+  if (result && result.errcode && result.errcode !== 0) throw new Error('submit rejected');
+}
+
 function openLead() {
   closeModal($('#productModal'));
   $('#leadModal').classList.add('open');
   $('#leadModal').setAttribute('aria-hidden', 'false');
   $('#leadTip').hidden = true;
+  if ($('#leadErr')) $('#leadErr').hidden = true;
   document.body.style.overflow = 'hidden';
 }
 
@@ -776,15 +845,23 @@ function initLead() {
   ['#openLeadFromHeader', '#openLeadFromCta'].forEach((sel) => $(sel).addEventListener('click', openLead));
   $('#leadModalClose').addEventListener('click', () => closeModal($('#leadModal')));
   $('#leadModal').addEventListener('click', (e) => { if (e.target === $('#leadModal')) closeModal($('#leadModal')); });
-  $('#leadForm').addEventListener('submit', (e) => {
+  $('#leadForm').addEventListener('submit', async (e) => {
     e.preventDefault();
+    const btn = e.target.querySelector('button[type=submit]');
     const data = Object.fromEntries(new FormData(e.target).entries());
-    data.time = new Date().toISOString();
-    const saved = JSON.parse(localStorage.getItem('wuzheng_leads') || '[]');
-    saved.push(data);
-    localStorage.setItem('wuzheng_leads', JSON.stringify(saved));
-    e.target.reset();
-    $('#leadTip').hidden = false;
+    const time = new Date().toLocaleString('zh-CN', { hour12: false });
+    $('#leadTip').hidden = true;
+    if ($('#leadErr')) $('#leadErr').hidden = true;
+    if (btn) { btn.disabled = true; btn.textContent = '提交中…'; }
+    try {
+      await submitLead(data, time);
+      e.target.reset();
+      $('#leadTip').hidden = false;
+    } catch (err) {
+      if ($('#leadErr')) $('#leadErr').hidden = false;
+    } finally {
+      if (btn) { btn.disabled = false; btn.textContent = '提交需求'; }
+    }
   });
 }
 
