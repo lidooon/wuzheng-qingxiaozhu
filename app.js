@@ -94,9 +94,10 @@ const PRODUCTS = [
     id: '4qm-1200-self',
     model: '4QM-1200自走式',
     name: '4QM-1200 自走式包膜机',
+    shortName: '自走式包膜机',
     category: '青饲料包膜机',
     categoryKey: 'wrapper',
-    image: 'assets/products/product-3.png',
+    image: 'assets/products/product-8.png',
     tag: '自走式 · 快速包膜锁鲜',
     desc: '搭配 4QZ-M30 / 4QZ-M2600 使用可实现快速包膜锁鲜，电控液压、自动化程度高。',
     highlights: [
@@ -245,7 +246,7 @@ const MODEL_ALIASES = {
   '4qz-2600': '4QZ-2600', '4qz2600': '4QZ-2600', '2600收获机': '4QZ-2600',
   '4qz-m2600': '4QZ-M2600', '4qzm2600': '4QZ-M2600', 'm2600': '4QZ-M2600',
   '4qm-1200': '4QM-1200', '4qm1200': '4QM-1200', '1200包膜机': '4QM-1200',
-  'lx6': '4QM-1200', 'lz6': '4QM-1200', '4qm1200包膜机': '4QM-1200',
+  'lx6': '4QM-1200', 'lz6': '4QM-1200自走式', '4qm1200包膜机': '4QM-1200',
   '4qm-1200自走式': '4QM-1200自走式', '4qm1200自走式': '4QM-1200自走式', '自走式包膜机': '4QM-1200自走式', '1200自走式包膜机': '4QM-1200自走式',
   '4qz-350': '4QZ-350', '4qz350': '4QZ-350', '350收获机': '4QZ-350',
   'h350a': '4QZ-350', 'h350b': '4QZ-350', 'h350': '4QZ-350',
@@ -645,7 +646,7 @@ function renderProducts(filter = 'all') {
       </div>
       <div class="product-content">
         <div class="product-model">${p.model}</div>
-        <h3>${p.name.replace(p.model + ' ', '')}</h3>
+        <h3>${p.shortName || p.name.replace(p.model + ' ', '')}</h3>
         <p class="product-desc">${p.desc}</p>
         <div class="spec-row">
           ${p.pills.slice(0, 3).map((s) => `<span class="spec-pill"><b>${s[0]}</b> ${s[1]}</span>`).join('')}
